@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101a19">
+  <meta name="description" content="A mobile chess game with a home-built rules engine and a five-second AI opponent.">
+  <title>Grandmaster Chess</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">♞</div>
+      <div>
+        <p class="eyebrow">A THINKING GAME</p>
+        <h1>Grandmaster Chess</h1>
+      </div>
+    </header>
+
+    <section class="game-card" aria-label="Chess game">
+      <div class="opponent-row">
+        <div class="avatar">♚</div>
+        <div class="opponent-copy"><strong>Black · The Challenger</strong><span>Up to 5 seconds per move</span></div>
+        <span class="live-dot" aria-label="Ready"></span>
+      </div>
+
+      <div id="status" class="status" role="status" aria-live="polite">Loading the board…</div>
+      <div id="board" class="board" role="grid" aria-label="Chess board"></div>
+
+      <div class="controls">
+        <button id="undo" class="button secondary" type="button">↶ <span>Undo turn</span></button>
+        <button id="new-game" class="button primary" type="button">New game <span aria-hidden="true">↗</span></button>
+      </div>
+      <p id="note" class="note">You play White. Tap a piece, then a highlighted square.</p>
+    </section>
+
+    <footer>Move backups and your current game stay in this browser on this device.</footer>
+  </main>
+  <script src="chess.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
